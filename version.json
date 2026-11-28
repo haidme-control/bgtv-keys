@@ -1,6 +1,6 @@
 {
-  "code": 3,
-  "name": "1.2",
-  "url": "https://github.com/haidme-control/bgtv-keys/releases/download/v1.2/BulgarianTV.apk",
-  "notes": "Тестово обновление."
+  "code": 4,
+  "name": "1.3",
+  "url": "https://github.com/haidme-control/bgtv-keys/releases/download/v1.3/BulgarianTV.apk",
+  "notes": "Меню на цял екран при докосване: предишен/следващ канал и връщане към списъка."
 }
